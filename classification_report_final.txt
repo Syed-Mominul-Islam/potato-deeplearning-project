@@ -1,0 +1,15 @@
+                    precision    recall  f1-score   support
+
+       Black Scurf       0.97      0.99      0.98       190
+          Blackleg       0.86      0.98      0.92       202
+Blackspot Bruising       0.96      0.96      0.96       205
+         Brown Rot       0.98      0.96      0.97       188
+       Common Scab       0.96      0.93      0.95       205
+           Dry Rot       0.97      0.90      0.93       262
+  Healthy Potatoes       0.95      0.99      0.97       182
+          Pink Rot       0.98      0.98      0.98       197
+          Soft Rot       0.94      0.90      0.92       196
+
+          accuracy                           0.95      1827
+         macro avg       0.95      0.95      0.95      1827
+      weighted avg       0.95      0.95      0.95      1827
